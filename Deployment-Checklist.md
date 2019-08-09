@@ -10,3 +10,4 @@ To test out a new release, here is a checklist to make sure we're doing it right
 8. Use fab to release to gnps and tag release
 9. Run through all Jenkins Tests
 
+Note, within the result.xml of your workflow, you should include a button that says "clone to latest version of workflow" which will simply link back to the workflow page with the workflow name without a specific version selected. This will make sure to select the latest version of the workflow, whereas the clone button links back to the specific version that was cloned. 
