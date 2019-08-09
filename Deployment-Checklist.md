@@ -1,4 +1,12 @@
-1. Use fab to release to proteomics2
-2. Run through all Jenkins Tests
-3. Use fab to release to gnps and tag release
-4. Run through all Jenkins Tests
+To test out a new release, here is a checklist to make sure we're doing it right for workflows that are tied to release cycles
+
+1. Create a new release on GitHub, these will be incremented numerically
+2. Remember the release number, update version in input.xml for workflows you are deploying to be "release_<version>"
+3. Update tool.xml prefix for all tools found in the tool directory to be "<tool folder>/release_<version>/<actual tool". For example for release 8, the scripts for molecular networking would be in metabolomicsnetsv2/release_8/scripts
+4. Update the fab deployment script at the top with the VERSION tag to make sure to copy the tools into the correct location, this will copy the newest tools to "/data/cluster/tools/<tool folder>/release_<version>/<actual tool>"
+5. Update the fab deployment script at the top with the VERSION tag to make sure to copy the workflow files into the correct location. Specifically, the workflow files will be copied into two locations, as the default and the specific version, for example, the workflow files for release 8 of molecular networking will go to "/ccms/workflow/metabolomics-snets-v2/" and "/ccms/workflow/metabolomics-snets-v2/release_8"
+6. Use fab to release to proteomics2
+7. Run through all Jenkins Tests
+8. Use fab to release to gnps and tag release
+9. Run through all Jenkins Tests
+
