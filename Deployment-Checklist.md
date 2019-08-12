@@ -12,7 +12,7 @@ To test out a new release, here is a checklist to make sure we're doing it right
 10. Publish Release
 11. Increment all version numbers in repo to make sure new code does not overwrite deployment code
 
-Note, within the result.xml of your workflow, you should include a button that says "clone to latest version of workflow" which will simply link back to the workflow page with the workflow name without a specific version selected. This will make sure to select the latest version of the workflow, whereas the clone button links back to the specific version that was cloned. 
+Note, within the result.xml of your workflow, you should include a button that says "clone to latest version of workflow" which will simply link back to the workflow page with the workflow name with a specific version selected as "current". This will make sure to select the latest version of the workflow, whereas the clone button links back to the specific version that was cloned. 
 
 
 ## Versioning Behavior 
