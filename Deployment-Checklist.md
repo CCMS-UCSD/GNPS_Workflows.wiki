@@ -33,4 +33,4 @@ https://proteomics2.ucsd.edu/ProteoSAFe/index.jsp?params=%7B%22workflow%22%3A%22
 
 In the event the version is unavailable, it will default to the latest:
 
-https://proteomics2.ucsd.edu/ProteoSAFe/index.jsp?params=%7B%22workflow%22%3A%22METABOLOMICS-SNETS-V2%22%2C%20%22workflow_version%22%3A%20%22latest%22%7D
+https://proteomics2.ucsd.edu/ProteoSAFe/index.jsp?params=%7B%22workflow%22%3A%22METABOLOMICS-SNETS-V2%22%2C%20%22workflow_version%22%3A%20%22current%22%7D
