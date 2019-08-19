@@ -3,14 +3,13 @@ To test out a new release, here is a checklist to make sure we're doing it right
 1. Create a new release on GitHub, these will be incremented numerically
 2. Remember the release number, update version in input.xml for workflows you are deploying to be "release_<version>"
 3. Update tool.xml prefix for all tools found in the tool directory to be "<tool folder>/release_<version>/<actual tool>". For example for release 8, the scripts for molecular networking would be in metabolomicsnetsv2/release_8/scripts
-4. Update the fab deployment script at the top with the VERSION tag to make sure to copy the tools into the correct location, this will copy the newest tools to "/data/cluster/tools/<tool folder>/release_<version>/<actual tool>"
-5. Update the fab deployment script at the top with the VERSION tag to make sure to copy the workflow files into the correct location. Specifically, the workflow files will be copied into two locations, as the default and the specific version, for example, the workflow files for release 8 of molecular networking will go to "/ccms/workflow/metabolomics-snets-v2/" and "/ccms/workflow/metabolomics-snets-v2/versions/release_8"
-6. Use fab to release to proteomics2
-7. Run through all Jenkins Tests
-8. Use fab to release to gnps and tag release
-9. Run through all Jenkins Tests
-10. Publish Release
-11. Increment all version numbers in repo to make sure new code does not overwrite deployment code
+4. Update the Makefile deployment script for each build target e.g. update_workflow_xml:feature-based-molecular-networking,release_9 where the release is release_9 to make sure to copy the tools into the correct location, this will copy the newest tools to "/data/cluster/tools/<tool folder>/release_<version>/<actual tool>" and the workflows will go to "/ccms/workflow/metabolomics-snets-v2/" and "/ccms/workflow/metabolomics-snets-v2/versions/release_8"
+5. Use fab to release to proteomics2
+6. Run through all Jenkins Tests
+7. Use fab to release to gnps and tag release
+8. Run through all Jenkins Tests
+9. Publish Release
+10. Increment all version numbers in repo to make sure new code does not overwrite deployment code
 
 Note, within the result.xml of your workflow, you should include a button that says "clone to latest version of workflow" which will simply link back to the workflow page with the workflow name with a specific version selected as "current". This will make sure to select the latest version of the workflow, whereas the clone button links back to the specific version that was cloned. 
 
